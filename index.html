@@ -82,11 +82,13 @@ section{padding:150px 0}
 
 /* imagine day photograph */
 .moment{background:var(--mist);padding:120px 28px}
-.frame{margin:0 auto;max-width:1000px;background:#fff;padding:14px 14px 0;box-shadow:0 30px 60px -30px rgba(0,33,69,.35);border:1px solid #d9e3ee}
-.frame img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.frame figcaption{padding:22px 10px 26px;color:var(--grey);font-size:.92rem}
-.frame .label{display:block;margin:0 0 6px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1000px;margin:28px auto 0}.pair .frame{width:100%;margin:0}
+.board{margin:0 auto;max-width:clamp(760px,106vh,1000px);max-width:clamp(760px,106svh,1000px);background:#fff;padding:14px;box-shadow:0 30px 60px -30px rgba(0,33,69,.35);border:1px solid #d9e3ee}
+.board figure{margin:0}
+.board img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.board .topshot img{aspect-ratio:12/5;object-position:50% 90%}
+.board figcaption{padding:14px 10px 18px;color:var(--grey);font-size:.92rem;line-height:1.6}
+.board .label{display:block;margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair figcaption{padding:12px 6px 0}
 
 /* about */
 .about .quote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.35rem);line-height:1.4;margin:0 0 44px}
@@ -151,11 +153,10 @@ footer span{display:block}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:1180px){.bar nav a{margin-left:22px;font-size:.85rem}.bar nav{white-space:nowrap}}
+@media (max-width:560px){.board{padding:8px 8px 14px}.board .topshot img{aspect-ratio:16/9}.pair{grid-template-columns:1fr;gap:16px}}
 @media (max-width:860px){
   .notice{padding:64px 0}
   .moment{padding:70px 14px}
-  .frame{padding:8px 8px 0}
-  .pair{grid-template-columns:1fr;gap:22px;margin-top:22px}
   .facts li{display:block;margin:0 0 8px}
   .bar,.bar.solid{padding:14px 22px}
   .bar nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:8px 22px 20px}
@@ -212,10 +213,12 @@ footer span{display:block}
 </section>
 
 <section class="moment center" aria-label="ESA events">
-  <figure class="frame rv"><img src="/images/master-your-ma.jpg" width="2000" height="1125" alt="Eight people smiling at a table at the ESA’s Master Your MA event in Buchanan Tower" loading="lazy"><figcaption><span class="label">Master Your MA 2026</span>The ESA’s panel on master’s programs, in Buchanan Tower</figcaption></figure>
-  <div class="pair">
-    <figure class="frame rv"><img src="/images/colloquium-2026.jpg" width="1008" height="567" alt="A presenter at a podium speaking to an audience, with slides on the screen, at the ESA Colloquium 2026" loading="lazy"><figcaption><span class="label">ESA Colloquium 2026</span>A presenter speaking to the audience</figcaption></figure>
-    <figure class="frame rv"><img src="/images/master-your-ma-audience.jpg" width="1400" height="788" alt="Four students listening at the ESA’s Master Your MA event" loading="lazy"><figcaption><span class="label">Master Your MA 2026</span>Students at the panel</figcaption></figure>
+  <div class="board rv">
+    <figure class="topshot"><img src="/images/master-your-ma.jpg" width="2000" height="1125" alt="Eight people smiling at a table at the ESA’s Master Your MA event in Buchanan Tower" loading="lazy"><figcaption><span class="label">Master Your MA 2026</span>The ESA’s panel on master’s programs, in Buchanan Tower</figcaption></figure>
+    <div class="pair">
+      <figure><img src="/images/master-your-ma-audience.jpg" width="1400" height="788" alt="Four students listening at the panel" loading="lazy"><figcaption><span class="label">Students at the panel</span></figcaption></figure>
+      <figure><img src="/images/colloquium-2026.jpg" width="1008" height="567" alt="A presenter at a podium speaking to an audience, with slides on the screen, at the ESA Colloquium 2026" loading="lazy"><figcaption><span class="label">ESA Colloquium 2026</span></figcaption></figure>
+    </div>
   </div>
 </section>
 
